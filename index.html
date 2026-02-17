@@ -6,6 +6,27 @@
     <title>Document</title>
 </head>
 <body>
+    <a href="./handler.html">handler page</a>
     <h1>Hello</h1>
+    <!-- option 1 for event handler -->
+    <button onclick="console.log('hello')">hello1</button>
+    <button onclick="console.log('hello2')">hello2</button>
+    <button onclick="console.log('hello3')">hello3</button><br><br>
+
+    <!-- option 2 for event handler -->
+     <button onclick="makeRed()">make red</button>
+     <button onclick="fontBoroKoro()">font boro koro</button><br><br>
+
+     <!-- option 3; for event handler using onclick into a function -->
+      <button id="italic_btn">make italic</button><br><br>
+
+      <!-- option 4; for event handler -->
+       <button id="makePurple">make purple</button><br><br>
+
+       <!-- option 5: addEventListener -->
+        <h1 id="h1Title">Hello world, come to my home.</h1>
+        <button id="makeGreen">make green</button>
+
+    <script src="./js_files/events.js"></script>
 </body>
 </html>
